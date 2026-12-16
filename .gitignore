@@ -1,0 +1,27 @@
+# Segredos: nunca versionados (deixe um *.example com os nomes)
+.env
+.env.*
+!.env.example
+*secrets*.y*ml
+!*secrets.example.y*ml
+
+# Configuração pessoal do agente
+.claude/settings.local.json
+
+# Build, dependências e logs
+__pycache__/
+*.pyc
+node_modules/
+target/
+build/
+dist/
+.next/
+logs/
+*.log
+
+# IDE e sistema
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

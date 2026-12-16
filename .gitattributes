@@ -1,0 +1,6 @@
+# Quebras LF nos arquivos que o sync compara e grava (evita bloco "velho" só por CRLF no Windows)
+*.md   text eol=lf
+*.py   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.sh   text eol=lf

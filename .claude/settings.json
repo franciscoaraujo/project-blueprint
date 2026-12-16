@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I tools/agents/sync_regras.py --sessao || true",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

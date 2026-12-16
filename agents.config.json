@@ -1,0 +1,7 @@
+{
+  "central": "project-blueprint",
+  "bloco": "docs/agents/regras-compartilhadas.md",
+  "licoes": "docs/agents/licoes.md",
+  "licoes_modelo": "docs/agents/licoes-modelo.md",
+  "repositorios": []
+}
